@@ -1,5 +1,9 @@
 # Spondplan
 
+> [!WARNING]
+> **Avviklet / Deprecated:** Dette prosjektet er erstattet av [Hana Team Manager](https://hana-team-manager.onrender.com/).
+> Appen på GitHub Pages er tatt ned, og dette repoet vedlikeholdes ikke lenger.
+
 Planleggingsverktøy for trenere – øktplanlegging med data fra [Spond](https://spond.com).
 Mobilvennlig PWA (installerbar på telefonen, fungerer offline).
 
@@ -48,6 +52,5 @@ npm run icons    # regenerer PWA-ikoner i public/icons/
 
 ## Deploy
 
-Push til `main` bygger og deployer til GitHub Pages via
-`.github/workflows/deploy-pages.yml` (krever at Pages-kilde er satt til
-"GitHub Actions" i repo-innstillingene). Appen ligger på `/spondplan/`.
+GitHub Pages-distribusjonen er deaktivert, og `.github/workflows/deploy-pages.yml` er fjernet.
+Se [Hana Team Manager](https://hana-team-manager.onrender.com/) for den nye appen.

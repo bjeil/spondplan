@@ -1,5 +1,9 @@
 # Supabase-oppsett for Spondplan
 
+> [!WARNING]
+> **Avviklet / Deprecated:** Spondplan er erstattet av [Hana Team Manager](https://hana-team-manager.onrender.com/).
+> Tilhørende Supabase-ressurser er under avvikling.
+
 ## Miljø (besluttet — issue #11)
 Det finnes **ett** miljø: Supabase-prosjektet **`sandbox`** med skjema **`spondplan`**.
 Tabellene ligger som `spondplan.players`, `spondplan.topics`, osv. (aldri `public`).
